@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div id="container">
+    <h1>SNAKE</h1>
+    <div id="scoreboard">
+      <span>Puntuación: <span id="score">0</span></span>
+      <span>Récord: <span id="highscore">0</span></span>
+    </div>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div id="message">
+      <p id="msg-text">Presiona <strong>Enter</strong> o <strong>Espacio</strong> para comenzar</p>
+    </div>
+    <div id="controls">
+      <div class="ctrl-row">
+        <button class="ctrl-btn" id="btn-up">▲</button>
+      </div>
+      <div class="ctrl-row">
+        <button class="ctrl-btn" id="btn-left">◀</button>
+        <button class="ctrl-btn" id="btn-down">▼</button>
+        <button class="ctrl-btn" id="btn-right">▶</button>
+      </div>
+    </div>
+    <p id="hint">Usa las flechas del teclado o los botones</p>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
